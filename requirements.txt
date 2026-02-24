@@ -1,0 +1,22 @@
+# keep crewai at this version as specified
+crewai==0.130.0
+crewai-tools==0.47.1
+
+fastapi==0.110.3
+uvicorn==0.29.0
+python-multipart==0.0.9
+
+openai==1.30.5
+langchain-core==0.1.52
+langchain-community==0.0.38
+
+pypdf==4.2.0
+
+python-dotenv==1.0.1
+
+# for the celery queue worker bonus feature
+celery==5.3.6
+redis==5.0.4
+
+pydantic==2.7.1
+click==8.1.7
